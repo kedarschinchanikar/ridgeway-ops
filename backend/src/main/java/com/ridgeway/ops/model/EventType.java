@@ -1,0 +1,14 @@
+package com.ridgeway.ops.model;
+
+public enum EventType {
+    FENCE_ALERT,
+    VEHICLE_DETECTION,
+    BADGE_SUCCESS,
+    BADGE_FAILURE,
+    DRONE_OBSERVATION,
+    MOTION_SENSOR,
+    SHIFT_CHANGE,
+    SUPERVISOR_NOTE,
+    ACCESS_GRANTED,
+    ACCESS_DENIED
+}

@@ -1,0 +1,162 @@
+.briefing {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.briefing-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px 24px;
+}
+
+.section-title {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--accent);
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-icon { font-size: 12px; }
+
+/* Executive Summary */
+.executive-summary {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text-primary);
+}
+
+.executive-summary p:first-child {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Incidents */
+.incidents-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Drone Report */
+.drone-stats {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.drone-stat strong { color: var(--text-primary); }
+.drone-stat.reactive strong { color: var(--high); }
+
+.patrol-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.patrol-card {
+  padding: 12px 16px;
+  background: var(--bg-secondary);
+  border-radius: 6px;
+  border-left: 3px solid var(--info);
+}
+
+.patrol-card.reactive { border-left-color: var(--high); }
+
+.patrol-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.patrol-time {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+  font-size: 13px;
+}
+
+.patrol-zones { color: var(--text-muted); font-size: 12px; }
+
+.patrol-findings {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.badge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.reactive-badge {
+  background: var(--high);
+  color: #000;
+}
+
+/* Follow-ups */
+.followups-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.followup-card {
+  padding: 12px 16px;
+  background: var(--bg-secondary);
+  border-radius: 6px;
+  border-left: 3px solid var(--border);
+}
+
+.followup-card.priority-high { border-left-color: var(--high); }
+.followup-card.priority-medium { border-left-color: var(--medium); }
+.followup-card.priority-low { border-left-color: var(--low); }
+
+.followup-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.priority-badge {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 2px 8px;
+  border-radius: 3px;
+}
+
+.priority-badge.high { background: var(--high); color: #000; }
+.priority-badge.medium { background: var(--medium); color: #000; }
+.priority-badge.low { background: var(--low); color: #000; }
+
+.followup-assignee {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.followup-desc {
+  font-size: 13px;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.followup-incident {
+  font-size: 11px;
+  color: var(--text-muted);
+}
