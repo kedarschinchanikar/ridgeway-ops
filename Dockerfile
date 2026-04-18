@@ -17,5 +17,4 @@ FROM eclipse-temurin:17-jre-jammy
 WORKDIR /app
 COPY --from=backend-build /app/backend/target/*.jar app.jar
 EXPOSE 8080
-ENV JAVA_OPTS="-Xmx256m"
-ENTRYPOINT ["sh", "-c", "java $JAVA_OPTS -Dserver.port=$PORT -jar app.jar"]
+ENTRYPOINT ["java", "-Xmx256m", "-jar", "app.jar"]
